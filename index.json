@@ -3,19 +3,11 @@
   "name": "untitled-character-member-cutout-res021",
   "kind": "member_cutout",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-28T20:45:45.987877+00:00",
+  "updatedAt": "2026-12-07T14:07:27.621689+00:00",
   "bundleCount": 67,
-  "fileCount": 1188,
-  "totalBytes": 293136172,
+  "fileCount": 1178,
+  "totalBytes": 292409186,
   "files": [
-    {
-      "path": "res021_no001/deck_l_wide.png",
-      "bundleName": "character/member_cutout/res021_no001",
-      "sha256": "8ff2ce53b1408167f7fdec62f77038277520feb16344e9c5588336095283c130",
-      "size": 84920,
-      "width": 351,
-      "height": 425
-    },
     {
       "path": "res021_no001/player_cell_result.png",
       "bundleName": "character/member_cutout/res021_no001",
@@ -33,36 +25,12 @@
       "height": 484
     },
     {
-      "path": "res021_no001/full.png",
-      "bundleName": "character/member_cutout/res021_no001",
-      "sha256": "d7fc28d676e0e446ce04f6230141ad9325206ac3827ed97c4fdd4685966a3875",
-      "size": 149357,
-      "width": 526,
-      "height": 505
-    },
-    {
       "path": "res021_no001/deck_ss.png",
       "bundleName": "character/member_cutout/res021_no001",
       "sha256": "b658df726431518bdf4dd20706dc6e1afca9ede51c353c78e48eeec498f082b7",
       "size": 120958,
       "width": 426,
       "height": 246
-    },
-    {
-      "path": "res021_no001/deck_s.png",
-      "bundleName": "character/member_cutout/res021_no001",
-      "sha256": "b4beae9be75826fcc4bb669fe90b271ba4ee9f9c4e5923a0fbd643d42006fb0f",
-      "size": 44515,
-      "width": 299,
-      "height": 259
-    },
-    {
-      "path": "res021_no001/player_cell_result-2.png",
-      "bundleName": "character/member_cutout/res021_no001",
-      "sha256": "17dae08adc7ac35b3b74fb48220c3932c87f21549585ba224b90b47a99d7c6a2",
-      "size": 67248,
-      "width": 351,
-      "height": 344
     },
     {
       "path": "res021_no001/player_cell_matching.png",
@@ -81,7 +49,7 @@
       "height": 1261
     },
     {
-      "path": "res021_no001/full-2.png",
+      "path": "res021_no001/full.png",
       "bundleName": "character/member_cutout/res021_no001",
       "sha256": "ef174d958b56d24870ad2cf615d5de97ff17415ffcf4b90387c8f53626d0d1ff",
       "size": 267667,
@@ -89,7 +57,7 @@
       "height": 576
     },
     {
-      "path": "res021_no001/deck_s-2.png",
+      "path": "res021_no001/deck_s.png",
       "bundleName": "character/member_cutout/res021_no001",
       "sha256": "fd650ed2c76cb815064a58ad27dae150c044d1f7d79187398bb4c13a866f9c68",
       "size": 120892,
@@ -97,31 +65,7 @@
       "height": 294
     },
     {
-      "path": "res021_no001/player_cell_matching-2.png",
-      "bundleName": "character/member_cutout/res021_no001",
-      "sha256": "afb160ca84dd33aef7da532661febb71d8ba8b9d0151e40c95c9a562cbb0c92a",
-      "size": 83440,
-      "width": 295,
-      "height": 477
-    },
-    {
-      "path": "res021_no001/deck_ss-2.png",
-      "bundleName": "character/member_cutout/res021_no001",
-      "sha256": "e718c88f3a930980cae55baa3432dc87389ae76ae3a4666a7565e0e506339a61",
-      "size": 45339,
-      "width": 374,
-      "height": 216
-    },
-    {
-      "path": "res021_no001/deck.png",
-      "bundleName": "character/member_cutout/res021_no001",
-      "sha256": "f82a2466c54d25c8f8bad47530290530399a346469f1fa47f3130eea97683504",
-      "size": 71634,
-      "width": 274,
-      "height": 449
-    },
-    {
-      "path": "res021_no001/deck_l_wide-2.png",
+      "path": "res021_no001/deck_l_wide.png",
       "bundleName": "character/member_cutout/res021_no001",
       "sha256": "b2c4f84ae72f55218ea8ad268f326488bfda47cae249f8947753d0ec2d1f73f7",
       "size": 185129,
@@ -137,7 +81,7 @@
       "height": 576
     },
     {
-      "path": "res021_no001/deck-2.png",
+      "path": "res021_no001/deck.png",
       "bundleName": "character/member_cutout/res021_no001",
       "sha256": "fbf2193b35780eb8cd8fbe04489f13931073af2ec8d5335b3dfe2720ecc99c52",
       "size": 160998,
@@ -153,36 +97,12 @@
       "height": 576
     },
     {
-      "path": "res021_no001/deck_l-2.png",
-      "bundleName": "character/member_cutout/res021_no001",
-      "sha256": "46cee21cb0176e0f95865f7d1a6ca5f07d9a1414eabb332b34e8207e68e4cdc2",
-      "size": 74179,
-      "width": 299,
-      "height": 425
-    },
-    {
       "path": "res021_no001/thumbnail_xl.png",
       "bundleName": "character/member_cutout/res021_no001",
       "sha256": "68707dd4c475c7584e359173eafeedaa5379cda2853e03f9954fca0534e06a14",
       "size": 128009,
       "width": 338,
       "height": 338
-    },
-    {
-      "path": "res021_no001/thumbnail_xl-2.png",
-      "bundleName": "character/member_cutout/res021_no001",
-      "sha256": "0d1e31e1741c102d849ae8ac55a570cef28010b15420003b8c921f645659c249",
-      "size": 51140,
-      "width": 297,
-      "height": 297
-    },
-    {
-      "path": "res021_no001/light_mode-2.png",
-      "bundleName": "character/member_cutout/res021_no001",
-      "sha256": "716c591cb079836524ebcd397ce094cc53fac8fb71ef28f6d2b1c02cc21dc44e",
-      "size": 55214,
-      "width": 180,
-      "height": 505
     },
     {
       "path": "res021_no002/player_cell_matching.png",
